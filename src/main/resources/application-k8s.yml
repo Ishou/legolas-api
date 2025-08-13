@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres.app.svc.cluster.local:5432/appdb
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
+  flyway:
+    url: jdbc:postgresql://postgres.app.svc.cluster.local:5432/appdb
+    user: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}

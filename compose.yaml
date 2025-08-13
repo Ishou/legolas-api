@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    environment:
+      - 'POSTGRES_DB=legolas'
+      - 'POSTGRES_PASSWORD=secret'
+      - 'POSTGRES_USER=legolas-api'
+    ports:
+      - '5432:5432'

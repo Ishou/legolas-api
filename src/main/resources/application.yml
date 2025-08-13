@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: legolas-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/legolas
+    username: legolas-api
+    password: secret
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  threads:
+    virtual:
+      enabled: true  # ok avec WebFlux et coroutines
+management.endpoints.web.exposure.include: health,info
